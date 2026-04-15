@@ -1,0 +1,17 @@
+[
+  {
+    "path": "src/index.js",
+    "type": "modified",
+    "summary": "Added dependency diagram generation"
+  },
+  {
+    "path": "src/cli.js",
+    "type": "added",
+    "summary": "Added CLI report generator"
+  },
+  {
+    "path": "legacy/old-parser.js",
+    "type": "deleted",
+    "summary": "Removed deprecated analyzer"
+  }
+]

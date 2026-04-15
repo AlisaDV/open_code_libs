@@ -1,0 +1,39 @@
+{
+  "name": "open-code-visual",
+  "version": "0.1.0",
+  "description": "Reusable CLI for visualizing file changes, dependencies, classes, and scripts.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "open-code-visual": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "visualize": "node src/cli.js",
+    "check": "node src/cli.js --root . --out visual-report.html",
+    "check:json": "node src/cli.js --root . --json"
+  },
+  "keywords": [
+    "visualization",
+    "mermaid",
+    "dependencies",
+    "code-map",
+    "changes",
+    "git-diff",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlisaDV/open_code_libs.git"
+  },
+  "homepage": "https://github.com/AlisaDV/open_code_libs#readme",
+  "bugs": {
+    "url": "https://github.com/AlisaDV/open_code_libs/issues"
+  },
+  "license": "MIT"
+}
